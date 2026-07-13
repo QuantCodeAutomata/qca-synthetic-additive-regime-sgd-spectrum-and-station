@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+*.log
+*.tmp
+.DS_Store
+
+# Generated binary data (reproducible via data/generate.py)
+data/weight_matrices/*.npy
+data/ou_trajectories.csv
